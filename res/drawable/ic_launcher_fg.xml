@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Клодик для иконки: сетка 14x8, пиксель = 4dp, в безопасной зоне 108x108 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#D97757"
+        android:pathData="M34,38h40v24h-40z M26,46h8v8h-8z M74,46h8v8h-8z M38,62h4v8h-4z M46,62h4v8h-4z M58,62h4v8h-4z M66,62h4v8h-4z" />
+    <path android:fillColor="#EA9A7D" android:pathData="M36,38h36v2h-36z" />
+    <path android:fillColor="#B85C3F" android:pathData="M34,60h40v2h-40z" />
+    <path android:fillColor="#1E1916" android:pathData="M42,42h4v8h-4z M62,42h4v8h-4z" />
+    <path android:fillColor="#FFF4E8" android:pathData="M44,42h2v2h-2z M64,42h2v2h-2z" />
+</vector>
